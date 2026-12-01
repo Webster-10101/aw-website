@@ -5,7 +5,7 @@ import WaitlistForm from "@/components/aw/WaitlistForm";
 import { LINKS } from "../links";
 
 // DRAFT copy (1 Dec 2026): for Alistair's review before launch.
-// Check the free week and prices against the purchases setup before going live.
+// Web is free during the beta (Al, 1 Dec); Pro prices shown as coming.
 
 export const metadata: Metadata = pageMeta(
   "Speak Up",
@@ -73,7 +73,7 @@ export default function SpeakUpPage() {
         </div>
         <div className="ffg-why">
           <h2 className="aw-h aw-h-m">What it costs</h2>
-          <p>Start free for your first week. After that, Speak Up Pro is:</p>
+          <p>Speak Up is free on the web while it&rsquo;s in beta. After that, Speak Up Pro will be:</p>
           <div className="speakup-prices">
             <PriceBlock amount="£7.99" label="a month" />
             <PriceBlock amount="£59.99" label="a year" detail="About £5 a month" />
