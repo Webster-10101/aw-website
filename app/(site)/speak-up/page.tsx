@@ -87,7 +87,7 @@ export default function SpeakUpPage() {
           <h2 className="aw-h aw-h-m">It&rsquo;s a beta</h2>
           <p>
             I&rsquo;m opening it to a small group first, so expect the odd rough edge. If something breaks or confuses
-            you, I&rsquo;d love to hear about it at <a href={LINKS.email}>hello@alistairwebster.com</a>. An iPhone app
+            you, I&rsquo;d love to hear about it at <a href="mailto:mail@alistairwebster.com">mail@alistairwebster.com</a>. An iPhone app
             is on the way.
           </p>
           <WaitlistForm label="Want to hear when it opens to everyone? Leave your email." />
