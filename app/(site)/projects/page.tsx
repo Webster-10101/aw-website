@@ -14,8 +14,8 @@ const PROJECTS = [
     icon: "mic",
     title: "Speak Up",
     body: "My speaking practice app: daily guided drills, a speaking fitness score, courses and AI coaching.",
-    link: "Join the waitlist",
-    href: "/#app",
+    link: "Try the beta",
+    href: "/speak-up",
   },
   {
     icon: "quiz",
