@@ -515,3 +515,6 @@ a.wd-work-card:hover { border-color: var(--line-strong); transform: translateY(-
 @keyframes wd-twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.6); opacity: .5; } }
 @media (prefers-reduced-motion: reduce) { .wd-art-float, .wd-art-cursor, .wd-art-twinkle { animation: none; } }
 @media (max-width: 900px) { .wd-hero { grid-template-columns: 1fr; } .wd-art { max-width: 340px; justify-self: start; } }
+
+/* ---------- /speak-up ---------- */
+.speakup-prices { display: flex; flex-wrap: wrap; gap: var(--space-5); margin: 4px 0; }

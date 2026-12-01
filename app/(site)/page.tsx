@@ -14,7 +14,6 @@ import {
   Waveform,
 } from "@/components/aw";
 import type { Metadata } from "next";
-import WaitlistForm from "@/components/aw/WaitlistForm";
 import { LINKS, track } from "./links";
 import { latestPosts } from "./substack";
 import { FAQS } from "./faqs";
@@ -340,10 +339,14 @@ export default async function Home() {
                 It&rsquo;s included for a year with the eight-week programme, along with courses and AI coaching to help
                 you keep growing long after we finish.
               </p>
-              <Button href="#programme" variant="secondary">
-                See what&rsquo;s included
-              </Button>
-              <WaitlistForm />
+              <div className="ctas">
+                <Button href="/speak-up" arrow>
+                  Try the Speak Up beta
+                </Button>
+                <Button href="#programme" variant="secondary">
+                  See what&rsquo;s included
+                </Button>
+              </div>
             </div>
           </div>
         </div>
