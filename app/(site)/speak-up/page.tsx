@@ -9,30 +9,30 @@ import { LINKS } from "../links";
 
 export const metadata: Metadata = pageMeta(
   "Speak Up",
-  "Speak Up is Alistair Webster's speaking practice app: a minute of practice a day, with warm, specific feedback on every rep. Now in beta in your browser.",
+  "Speak Up is a speaking practice app by Alistair Webster. Practise real speaking situations, get feedback, and see yourself grow. Now in beta in your browser.",
   "/speak-up"
 );
 
 const WHAT = [
   {
-    icon: "mic",
-    title: "Speak for a minute",
-    body: "Pick a prompt, a scenario or your own idea, and just talk.",
+    icon: "presentation",
+    title: "Practise real situations",
+    body: "Meetings, presentations, pitches, interviews, a toast. Rehearse the moments you actually face.",
   },
   {
     icon: "conversation",
-    title: "Get real feedback",
-    body: "Warm, specific notes on every rep: what worked, and one thing to try next.",
-  },
-  {
-    icon: "calendar",
-    title: "A 30-day challenge",
-    body: "Short daily lessons that build, one skill at a time.",
+    title: "Get specific feedback",
+    body: "Warm, honest notes on every rep: what worked, and one thing to try next time.",
   },
   {
     icon: "pitch",
-    title: "See yourself improve",
-    body: "Your reps and progress save, so you can watch it add up.",
+    title: "See yourself grow",
+    body: "Your reps and progress save, so you can look back and see how far you’ve come.",
+  },
+  {
+    icon: "spark",
+    title: "Skills you’ll use every day",
+    body: "A 30-day challenge builds clarity, structure and presence, one short lesson at a time.",
   },
 ];
 
@@ -42,18 +42,16 @@ export default function SpeakUpPage() {
       <div className="wrap ffg">
         <Note>Speak Up · beta</Note>
         <h1 className="aw-h aw-h-l">
-          A gym for <Gradient>your speaking.</Gradient>
+          Grow as a speaker, <Gradient>in your own time.</Gradient>
         </h1>
         <p className="lede">
-          Speak Up is my speaking practice app. A minute or two a day, out loud, with feedback that helps you get a
-          little better each time. It runs in your browser, so there&rsquo;s nothing to download.
+          Speak Up helps you get ready for the speaking moments in your life. Practise out loud, get feedback on what
+          you said and how you said it, and watch your skills grow. It runs in your browser, so there&rsquo;s nothing
+          to download.
         </p>
         <div className="ctas">
           <Button href={LINKS.speakUpApp} arrow external>
             Open Speak Up
-          </Button>
-          <Button href="/coaching" variant="secondary">
-            Coaching with me
           </Button>
         </div>
         <ul className="ffg-cards">
@@ -68,8 +66,9 @@ export default function SpeakUpPage() {
         <div className="ffg-why">
           <h2 className="aw-h aw-h-m">Why I made it</h2>
           <p>
-            Coaching sessions are where things click. Practice is where they stick. I wanted something my clients could
-            use between our calls, and that anyone could use to get a bit braver, a few minutes at a time.
+            Most of us only practise speaking when it counts, which is the worst time to learn. As a speaking coach, I
+            wanted something anyone could use on their own: a safe place to try things out, hear honest feedback, and
+            build skills that show up in everyday conversations, not just big talks.
           </p>
         </div>
         <div className="ffg-why">
@@ -80,7 +79,8 @@ export default function SpeakUpPage() {
             <PriceBlock amount="£59.99" label="a year" detail="About £5 a month" />
           </div>
           <p>
-            It&rsquo;s included for a year with my <a href="/coaching">eight-week coaching programme</a>.
+            Want more support? A year of Speak Up is included with my{" "}
+            <a href="/coaching">eight-week coaching programme</a>.
           </p>
         </div>
         <div className="ffg-why">
