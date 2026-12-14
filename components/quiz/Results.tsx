@@ -105,12 +105,17 @@ export default function Results() {
               <Gradient>{a.title}</Gradient>
             </h1>
             <p className="lede">{a.preview}</p>
+            {answers && status !== "done" && (
+              <p className="quiz-body">
+                That&rsquo;s the short version. <a href="#full-plan">Get your full personalised plan below</a>.
+              </p>
+            )}
           </div>
         </div>
       </section>
 
       <section className="section section-sunk quiz-plan-section">
-        <div className="wrap quiz-plan">
+        <div className="wrap quiz-plan" id="full-plan">
           {!ready ? null : !answers ? (
             <div className="quiz-plan-copy">
               <Note>Curious about yours?</Note>
@@ -124,8 +129,11 @@ export default function Results() {
             </div>
           ) : status === "done" ? (
             <div className="quiz-done aw-panel" role="status">
-              <h2 className="aw-h aw-h-m">Thanks, you&rsquo;re all set</h2>
-              <p className="quiz-body">{message}</p>
+              <h2 className="aw-h aw-h-m">Your full plan is on its way</h2>
+              <p className="quiz-body">
+                Check your inbox for your personalised plan as {a.title}: your strengths, where to grow, and three things to try
+                this week.
+              </p>
               <p className="quiz-body">It usually arrives within a few minutes. If you can&rsquo;t see it, check your spam folder.</p>
               <p className="quiz-body">
                 If you&rsquo;d like to talk through your results, you can{" "}
@@ -135,10 +143,26 @@ export default function Results() {
           ) : (
             <>
               <div className="quiz-plan-copy">
-                <h2 className="aw-h aw-h-m">What could you try next?</h2>
+                <Note>There&rsquo;s more</Note>
+                <h2 className="aw-h aw-h-m">Get your full speaking plan, free</h2>
                 <p className="lede">
-                  Get a personalised speaking plan with exercises to try this week. It&rsquo;s written by AI using your quiz answers.
+                  Your speaker type is just the headline. Pop in your email and I&rsquo;ll send you a full plan built from your answers.
                 </p>
+                <ul className="quiz-ticks">
+                  <li>
+                    <Icon name="check" />
+                    <span>What your answers say about you as a speaker</span>
+                  </li>
+                  <li>
+                    <Icon name="check" />
+                    <span>Your natural strengths, and where you can grow</span>
+                  </li>
+                  <li>
+                    <Icon name="check" />
+                    <span>Three practical things to try this week</span>
+                  </li>
+                </ul>
+                <p className="quiz-body">It&rsquo;s written by AI using your answers and lands in your inbox in a few minutes.</p>
               </div>
               <form className="contact-form aw-panel" onSubmit={onSubmit} noValidate>
                 <div className="contact-row">
@@ -157,7 +181,7 @@ export default function Results() {
                   <span>{CONSENT_TEXT}</span>
                 </label>
                 <button type="submit" className="aw-btn aw-btn-primary" disabled={status === "sending"}>
-                  {status === "sending" ? "Writing your plan…" : "Email me my speaking plan"}
+                  {status === "sending" ? "Writing your plan…" : "Email me my full plan"}
                 </button>
                 {status === "sending" && (
                   <p className="form-privacy" role="status">
