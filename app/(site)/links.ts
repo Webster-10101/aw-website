@@ -5,6 +5,7 @@ export const LINKS = {
   bookProgrammeSplit: "https://alistairwebster.com/coaching/pay-in-two",
   bookSession: "https://calendly.com/alistair-webster/single-session",
   quiz: "/speaker-quiz",
+  speakUpApp: "https://speak-up-app.vercel.app",
   substack: "https://speakupforgood.substack.com/",
   linkedin: "https://www.linkedin.com/in/alistair-webster/",
   ffg: "https://freelancingforgood.com",

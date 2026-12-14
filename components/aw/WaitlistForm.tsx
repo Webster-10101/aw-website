@@ -4,7 +4,7 @@ import { useState, type FormEvent } from "react";
 
 type Status = "idle" | "sending" | "done" | "error";
 
-export default function WaitlistForm() {
+export default function WaitlistForm({ label = "Want to try the app? Join the waitlist." }: { label?: string }) {
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
 
@@ -44,7 +44,7 @@ export default function WaitlistForm() {
   return (
     <form className="waitlist" onSubmit={onSubmit} noValidate>
       <label htmlFor="waitlist-email" className="waitlist-label">
-        Want to try the app? Join the waitlist.
+        {label}
       </label>
       <div className="waitlist-row">
         <input
